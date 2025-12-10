@@ -30,7 +30,8 @@ function App() {
 
   const messagesEndRef = useRef(null);
 
-  const backendUrl = "http://127.0.0.1:800/chat";
+  const backendUrl = "https://tapi-ai-review-backend.onrender.com/chat";
+
 
   // 새 메시지가 올 때마다 자동 스크롤
   useEffect(() => {
